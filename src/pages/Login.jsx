@@ -186,7 +186,7 @@ function LoginSuccessModal({ username, open, onClose }) {
   );
 }
 
-const API_URL = "https://digitalblits-admin.onrender.com";
+const API_URL = "https://digital-blits-admins.onrender.com";
 
 export default function Login({ refreshRecords }) {
   const [input, setInput] = useState("");
