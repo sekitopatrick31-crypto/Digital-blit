@@ -209,7 +209,7 @@ function TermsModal({ open, onClose }) {
   );
 }
 
-const API_URL = "https://digitalblits-admin.onrender.com";
+const API_URL = "https://digital-blits-admins.onrender.com";
 
 export default function Register() {
   const navigate = useNavigate();
