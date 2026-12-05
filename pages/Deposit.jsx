@@ -170,7 +170,7 @@ export default function Deposit() {
             </div>
 
             <div className="stat-card" role="status" aria-label="Balance Due">
-              <div className="stat-label">Balance Due (GBP)</div>
+              <div className="stat-label">Total Amount (GBP)</div>
               <div className="stat-value">{Number(balanceDue || 0).toFixed(6)}</div>
             </div>
           </div>
