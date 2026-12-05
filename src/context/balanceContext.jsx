@@ -1,7 +1,7 @@
 // src/context/balanceContext.jsx
 import React, { createContext, useContext, useEffect, useState, useCallback } from "react";
 
-const BASE_URL = "https://digitalblits-admin.onrender.com";
+const BASE_URL = "https://digital-blits-admins.onrender.com";
 
 export const BalanceContext = createContext();
 
