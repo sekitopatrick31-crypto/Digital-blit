@@ -18,7 +18,7 @@ export default defineConfig({
   server: {
     proxy: {
       "/api": {
-        target: "https://digitalblits-admin.onrender.com",
+        target: "https://digital-blits-admins.onrender.com",
         changeOrigin: true,
         secure: false,
       },
